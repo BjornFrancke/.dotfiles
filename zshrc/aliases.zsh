@@ -14,6 +14,7 @@ alias copyfile='pbcopy <'
 ##### Networking & ports #####
 alias myip='curl http://ipecho.net/plain; echo' # Get public ip
 alias ports='lsof -nP -iTCP -sTCP:LISTEN'  # see open TCP ports
+alias flushdns='sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder' # clear macOS DNS cache
 
 alias nvim='NVIM_APPNAME=nvim-francke nvim'
 # alias nvim='NVIM_APPNAME=nvim-francke-2 nvim'
